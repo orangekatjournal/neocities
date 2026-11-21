@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html>
+<html lang="en">
+<head>
+<title> ੈ✩‧₊˚art market˚₊‧✩。.</title>
+<meta charset="utf-8">
+
+<style>
+body {
+  background-color: #f4f4f6;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 3px;
+  background: url("backgrounds/parchmentpaper_picryl.jpg");
+  padding: 10px;
+  width: 745px;
+  height: 1000px;
+  margin: auto;
+  border-radius: 25px;
+}
+
+.container div {
+
+  padding: 5px;
+}
+
+.container div.content {
+  grid-area: content;
+  height: 900px;
+  width: 650px;
+  margin-right: 30px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  font-family: 'Georgia', monospace;
+  text-align: justify;
+  padding: 15px;
+}
+
+/* ===== Scrollbar CSS ===== */
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #BDB7A6 #DBD0B2;
+  }
+
+  /* Chrome, Edge, and Safari */
+  *::-webkit-scrollbar {
+    width: 16px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #DBD0B2;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #DBD0B2;
+    border-radius: 10px;
+    border: 3px solid #DBD0B2;
+  }
+
+p.big {
+  line-height: 1.5;
+}
+
+.img-hover-zoom {
+	--scale: 1;
+	--transition-duration: 250ms;
+	scale: var(--scale);
+	transition:
+		scale 
+		var(--transition-duration) 
+		ease-in-out;
+}
+
+.img-hover-zoom:hover {
+	--scale: 1.1;
+}
+
+.border {
+border-width: 7px;
+border-style: solid;
+border-image: url("images/imageborder.png") 7 fill round;       
+}
+
+</style>
+  </head>
+  
+  <body>
+  
+  <div class="container">
+
+  <div class="content">
+<br>
+	  <h3>art market</h3>
+      <h5>2026/11/21</h5>
+      <p class="big">
+	  <a target="_blank" href="images/artmarket1.jpg"><img class="border img-hover-zoom" width="250" style="margin: 20px;" src="images/artmarket1.jpg"></a><a target="_blank" href="images/artmarket2.jpg"><img class="border img-hover-zoom" width="250" style="margin: 20px;" src="images/artmarket2.jpg"></a>
+	  <br>I went to an art market today and bought so many beautiful things! I love supporting real human artists who make real human art.
+	  <br><br> Artists (most links lead to their ig): 
+		<a target="_blank" href="https://maarisoekov.ee/">maarisoekov.ee</a> | 
+		<a target=_blank" href="https://www.instagram.com/ra_artblog">ra_artblog</a> | 
+		<a target=_blank" href="https://www.instagram.com/karishouse.fi">karishouse.fi</a> | 
+		<a target=_blank" href="https://www.instagram.com/ellembi_designs">ellembi_designs</a> | 
+		<a target=_blank" href="https://www.instagram.com/nnananut">nnananut</a> | 
+		<a target=_blank" href="https://www.instagram.com/yeyewu57"yeyewu57</a> | 
+		<a target=_blank" href="https://www.instagram.com/oliheinola">oliheinola</a> | 
+		<a target=_blank" href="https://www.instagram.com/mia.minerva">mia.minerva</a>
+	  </p>
+	    
+<br><br>
+<a href="https://orangekat.neocities.org/"><img src="images/backbybettysgraphics.gif" alt="back button"></a>  
+</div>
+  </div>
+  
+  </body>
+</html>
