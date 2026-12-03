@@ -45,6 +45,8 @@ body {
   grid-area: menu;
   background: url("/backgrounds/celestialbackground.jpeg") repeat;
   height: 830px;
+  overflow-y: scroll;
+  overflow-x: hidden;
   width: 210px;
   padding: 15px;
   margin: auto;
@@ -63,7 +65,7 @@ body {
   border-color: white;
   height: 800px;
   overflow-x: hidden;
-  overflow-y: hidden;
+  overflow-y: scroll;
   font-family: 'Courier New', monospace;
 }
 
@@ -179,7 +181,18 @@ h3 {
     .lala::-webkit-scrollbar {
       display: none;
     }
-
+    
+    .guestbook {
+      width: 350px;
+      margin-left: -50px;
+      overflow-y:scroll;
+	    overflow-x:hidden;
+	  }
+	  
+	   .guestbook::-webkit-scrollbar {
+      display: none;
+    }
+    
 
   
 </style>
@@ -206,7 +219,8 @@ h3 {
 <img src="/images/star1divider.gif" width="200">
 <h2>update log</h2>
 <div style="width:200px;height:50px;line-height:1em;overflow-y: scroll; overflow-x:hidden;;padding:2px;background-color:#FCFADD;color:#714D03;border:4px double #DEBB07;">
-<font size="2">✩ 26/11/21 <a href="https://orangekat.neocities.org/artmarket">blog update</a>
+<font size="2">✩ 26/12/03 guestbook edits 
+<br>✩ 26/11/21 <a href="https://orangekat.neocities.org/artmarket">blog update</a>
 <br>✩ 26/11/14 added <a href="https://orangekat.neocities.org/youtubeconfessional">yt page</a>
 <br>✩ 26/11/01 logo + sidebar edits
 <br>✩ 26/10/31 added <a href="https://orangekat.neocities.org/dnd">dnd page</a>
@@ -225,6 +239,15 @@ h3 {
 <br>
 <img src="/images/star1divider.gif" width="200">
 <br><br>
+
+<div class="guestbook">
+
+<div style="width:300px;height:500px;line-height:1em;overflow-y: scroll; overflow-x:hidden;;padding:2px;background-color:transparent;color:#714D03;border:4px double #DEBB07;">
+<iframe src="https://orangekatart.atabook.org/" style ="width: 250px; height:500px; overflow-x:hidden; overflow-y:hidden;" title="kat's guestbook"></iframe>
+</div>
+
+</div>
+
 <iframe src="https://www5.cbox.ws/box/?boxid=954861&boxtag=Bizbc8" width="210px" height="200px" allowtransparency="yes" allow="autoplay" frameborder="0" scrolling="auto"></iframe>	   
 <br><br>
 <center>
@@ -272,6 +295,8 @@ h3 {
 	  <br><br>
 	  It's such a human thing to do, and one of the human traits that I find positive. I thought it would be fun to document memorable comments that I <a href="https://orangekat.neocities.org/youtubeconfessional">... Read more</a>
 	<br><br>
+
+	 
 	 </p>
 	</div>
 
