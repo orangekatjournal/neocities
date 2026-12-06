@@ -14,15 +14,15 @@ body {
 .container {
   display: grid;
   grid-template-areas:
-    "header header"
+    "topleft topright"
     "menu content"
     "footer footer";
   grid-template-columns: 1fr 3fr;
   gap: 3px;
   padding: 10px;
-  width: 650px;  
-  margin: auto;
+  width: 850px;  
   border-radius: 25px;
+  margin: auto;
 }
 
 .container div {
@@ -30,12 +30,25 @@ body {
   padding: 30px;
 }
 
-.container div.header {
-  grid-area: header;
-  background: url("images/visionboard.png") repeat;
-  height: 400px;
+.container div.topleft {
+  grid-area: topleft;
+  background: url("/backgrounds/celestialbackground.jpeg") repeat;
+  height: 300px;
+  width: 225px;
   font-size: 25px;
-  border-radius: 25px 25px 0px 0px;
+  border-radius: 25px 0px 0px 0px;
+  border-style: dotted;
+  border-width: thin;
+  border-color: white;
+}
+
+.container div.topright{
+  grid-area: topright;
+  background: url("/backgrounds/darkblue.jpeg") repeat;
+  height: 300px;
+  width: 500px;
+  font-size: 25px;
+  border-radius: 0px 25px 0px 0px;
   border-style: dotted;
   border-width: thin;
   border-color: white;
@@ -43,11 +56,10 @@ body {
 
 .container div.menu {
   grid-area: menu;
-  background: url("/backgrounds/flowerbackground.gif") repeat;
-  height: 530px;
-  width: 250px;
-  padding: 15px;
-  margin: auto;¨
+  background: url("/backgrounds/darkblue.jpeg") repeat;
+  height: 540px;
+  width: 225px;
+  margin: auto;
   overflow-x: hidden;
   overflow-y: scroll;
   border-style: dotted;
@@ -63,10 +75,9 @@ body {
   border-style: dotted;
   border-width: thin;
   border-color: white;
-  height: 540px;
+  height: 580px;
+  width: 540px;
   padding: 10px;
-  overflow-x: hidden;
-  overflow-y: scroll;
   font-family: 'Courier New', monospace;
 }
 
@@ -79,6 +90,7 @@ body {
   border-color: white;
   padding: 0px;
   height: 150px;
+  width: 850px;
   border-radius: 0px 0px 25px 25px;
 }
 
@@ -102,6 +114,10 @@ h2 {
 h3 {
   color: maroon;
   text-shadow: -1px 0 white, 0 1px white, 1px 0 white, 0 -1px white;
+}
+
+p.big {
+  line-height: 1.5;
 }
 
 .border {
@@ -178,8 +194,28 @@ border-image: url("images/goldframe.png") 35 fill round;
     .lala::-webkit-scrollbar {
       display: none;
     }
+	
+	.img-hover-zoom {
+	--scale: 1;
+	--transition-duration: 250ms;
+	scale: var(--scale);
+	transition:
+		scale 
+		var(--transition-duration) 
+		ease-in-out;
+}
 
+	.img-hover-zoom:hover {
+		--scale: 1.1;
+}
 
+.profile {
+	margin-top: 10px;
+	margin-left: 10px;
+	overflow-y:scroll;
+	overflow-x:hidden;
+	height: 460px;
+}
   
 </style>
 
@@ -187,53 +223,74 @@ border-image: url("images/goldframe.png") 35 fill round;
 
 <div class="container">
 
-<div class="header">
-<br><br><br><br><br><br><br><br><br><br><br><br>
-<a href="https://orangekat.neocities.org/"><img align="right" src="/images/backbybettysgraphics.gif" alt="back button"></a>
+<div class="topleft">
+<a target="_blank" href="/artwork/starterpack.png"><img class="border img-hover-zoom" width="220" src="/artwork/starterpack.png"></a>
+</div>
+
+<div class="topright">
+<center><a target="_blank" href="images/vision1.png"><img class="border img-hover-zoom" width="400px" src="images/vision1.png"></a></center>
 </div>
 
 <div class="menu">
-<center>
-              
+<center>   
+<a href="https://personalitypals.neocities.org/ENFJfriendship"><h2>ENFJ 1w2 so/sx 126</h2></a>
+
+<div style="width:200px;height:215px;line-height:2em;padding:5px;background-color:#FCFADD;color:black;border:4px double #DEBB07;background:url('backgrounds/flowerbackground.gif')">
+            <img class="border" align="left" height="100px" src="/images/tupac.png">
+            "I'm not saying I'm gonna change the world, but I guarantee that I will spark the brain that will change the world."
+</div>	
+<br>
 <a href="https://swiftyshq.neocities.org/fun/quiz/eon"><img width="220" src="https://swiftyshq.neocities.org/img/quiz/eon/vee1.png" alt="flareon" title="bold and extroverted, your friends love your chaotic and energetic nature"></a>
 <a href="https://www.theotaku.com/quizzes/view/3240/what_genre_of_manga_are_you%3F"><img border="0" width="220" src="http://www.theotaku.com/guru_results/3240_shoujo.jpg" alt="What Genre Of Manga Are You?"/></a><A href="https://www.theotaku.com/quizzes/view/3240/what_genre_of_manga_are_you%3F"></A>
 <center><a href="http://www.springhole.net" target="SH.net"><img width="220" src="http://i213.photobucket.com/albums/cc224/SyeraMiktayee/QuizPics/whatfairy_flowerfairy.gif"></a></center>
-<A href="https://www.theotaku.com/quizzes/view/393/what_tokyo_mew_mew_character_are_you%3F"><img border="0" width="220" src="http://www.theotaku.com/guru_results/393_Ichigo.jpg" alt="What Tokyo Mew Mew Character Are You?" /><br /></a><A href="https://www.theotaku.com/quizzes/view/393/what_tokyo_mew_mew_character_are_you%3F">What Tokyo Mew Mew Character Are You?</A><br>
+<A href="https://www.theotaku.com/quizzes/view/393/what_tokyo_mew_mew_character_are_you%3F"><img border="0" width="220" src="http://www.theotaku.com/guru_results/393_Ichigo.jpg" alt="What Tokyo Mew Mew Character Are You?" /></a>
 <a href="http://thousandroads.net/misc/pmdquiz/"><img width="220" src="http://thousandroads.net/misc/pmdquiz/static/results/Oshawott.png" alt="I am Oshawott!" /></a>
 <br>
 <a href="https://web.archive.org/web/20041231022527/http://star-girl.org/pages/quizzes/winnie/winniequiz.php" target="_blank">
-<img src="https://web.archive.org/web/20041215173753im_/http://star-girl.org/pages/quizzes/winnie/piglet.gif" alt="star-girl.org" border="0">
-</a><br>Find out which Winnie the Pooh Character you are @ star-girl.org!<br>
-<img width="220" src="https://web.archive.org/web/20040609043702im_/http://www.drudabear.com/cheerbearaward.jpg"><br><a href="https://web.archive.org/web/20040609043702/http://www.drudabear.com/quiz.htm">See what Care Bear you are.</a>
+<img width="220" src="https://web.archive.org/web/20041215173753im_/http://star-girl.org/pages/quizzes/winnie/piglet.gif" alt="star-girl.org" border="0">
+</a>
+<a href="https://web.archive.org/web/20040609043702/http://www.drudabear.com/quiz.htm"><img width="220" src="https://web.archive.org/web/20040609043702im_/http://www.drudabear.com/cheerbearaward.jpg"></a>
 
 </center>
 </div>
 
 <div class="content">
-<center>
-<h1>ENFJ 1w2 so/sx</h1>
-<img class="border" width="312" src="/artwork/starterpack.png">
-✩ <font size="1"><a href="https://personalitypals.neocities.org/ENFJfriendship">Tips for Nurturing a Friendship with an ENFJ</a></font><br><br>
 
-<div style="width:312px;height:210px;line-height:2em;overflow:auto;padding:5px;background-color:#FCFADD;color:black;border:4px double #DEBB07;background:url('backgrounds/flowerbackground.gif')">
-            <img class="border" align="left" height="100px" src="/images/tupac.png">
-            <br>"I'm not saying I'm gonna change the world, but I guarantee that I will spark the brain that will change the world."
-</div>  
+<div class="profile">
 
+<h2>KAT</h2>
+<p>
+<font color="black" size="3">
+<h2>
+Got tired of non-chronological feeds and online interactions without intention or agency. Found neocities!
+<br><br>
+✩ <u>SHE/HER, 32</u><br><br>
+✩ <u>HOBBIES</u>: <a href="https://orangekat.neocities.org/gallery">drawing</a>, <a href="https://orangekat.neocities.org/books">reading</a>, gaming, journaling, language learning, houseplants<br><br>
+✩ <u>IN MY BAG</u>: passport size planner, y1 mp3 player, kobo e-reader<br><br>
+✩ <u>GAMES</u>: overwatch, wow: forever, acnl, tomodachi life, new style boutique 2 fashion forward, nekoatsume, dota 2<br><br>
+✩ <u>MUSIC</u>: my chemical romance, mitski, slayyyter, poppy, radiohead, honningbarna<br><br>
+✩ <u>MOVIES</u>: x-men: first class, everything everwhere at once, pacific rim, inside out, zootopia
+</h2>
+</font>
+</p>
+
+<br><br><br>
+</div>
+<br>
+<center>  
+<font size="1"><h2><a href="https://orangekat.neocities.org/">HOME</a> | <a href="https://orangekat.neocities.org/memo">NEIGHBORS</a> | <a href="https://orangekatart.atabook.org/">GUESTBOOK</a></h2></font>
 </center>
 
 </div>
 
 <div class="footer">
 <br>
-<marquee width="100%" direction="right">
-                <a href="https://www.personality-database.com/profile/2559/officer-judy-hopps-zootopia-2016-mbti-personality-type" target="_blank"><img class="border" width="100px" src="/images/judy.jpeg" alt="judyicon"></a>
-                <a href="https://www.personality-database.com/profile/591252/ramattra-overwatch-mbti-personality-type" target="_blank"><img class="border" width="100px" src="/images/ramattra.png" alt="ramattraicon"></a>
-                <a href="https://www.personality-database.com/profile/11680/zack-de-la-rocha-hard-rock-heavy-metal-mbti-personality-type" target="_blank"><img class="border" width="100px" src="/images/zack.png" alt="zackcon"></a>
-                <a href="https://www.personality-database.com/profile/46968/thomas-sankara-historical-figures-1900s-mbti-personality-type" target="_blank"><img class="border" width="100px" src="/images/sankara.jpeg" alt="sankaracon"></a>
-                <a href="https://www.personality-database.com/profile/201424/diana-prince-wonder-woman-dc-super-hero-girls-mbti-personality-type" target="_blank"><img class="border" width="100px" src="/images/diana.png" alt="diana"></a>
-                <a href="https://www.personality-database.com/profile/47070/kyjur-rengoku-kimetsu-no-yaiba-mbti-personality-type" target="_blank"><img class="border" width="100px" src="/images/rengoku.jpeg" alt="rengokuicon"></a>
-</marquee>
+<a href="https://www.personality-database.com/profile/47070/kyjur-rengoku-kimetsu-no-yaiba-mbti-personality-type" target="_blank"><img class="border img-hover-zoom" width="100px" src="/images/rengoku.jpeg" alt="rengokuicon"></a>
+                <a href="https://www.personality-database.com/profile/2559/officer-judy-hopps-zootopia-2016-mbti-personality-type" target="_blank"><img class="border img-hover-zoom" width="100px" src="/images/judy.jpeg" alt="judyicon"></a>
+                <a href="https://www.personality-database.com/profile/591252/ramattra-overwatch-mbti-personality-type" target="_blank"><img class="border img-hover-zoom" width="100px" src="/images/ramattra.png" alt="ramattraicon"></a>
+                <a href="https://www.personality-database.com/profile/11680/zack-de-la-rocha-hard-rock-heavy-metal-mbti-personality-type" target="_blank"><img class="border img-hover-zoom" width="100px" src="/images/zack.png" alt="zackcon"></a>
+                <a href="https://www.personality-database.com/profile/46968/thomas-sankara-historical-figures-1900s-mbti-personality-type" target="_blank"><img class="border img-hover-zoom" width="100px" src="/images/sankara.jpeg" alt="sankaracon"></a>
+                <a href="https://www.personality-database.com/profile/201424/diana-prince-wonder-woman-dc-super-hero-girls-mbti-personality-type" target="_blank"><img class="border img-hover-zoom" width="100px" src="/images/diana.png" alt="diana"></a>
 
 </div>
 
