@@ -200,12 +200,44 @@ h3 {
 
     }
     
+.falling-snow {
+  --color: white;  /* snow color */
+  --speed: 20s;    /* lower = faster */
+}
 
+.falling-snow {
+  all: unset;
+  display: block !important;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  pointer-events: none;
+}
+
+.falling-snow::before,
+.falling-snow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color);
+  mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><circle cx='23' cy='31' r='2'/><circle cx='148' cy='12' r='1.5'/><circle cx='87' cy='96' r='1'/><circle cx='176' cy='128' r='2'/><circle cx='41' cy='164' r='1.5'/><circle cx='118' cy='181' r='1'/><path d='M130 54l2 4 4 2-4 2-2 4-2-4-4-2 4-2z'/></svg>") 0 0 / 200px;
+  animation: snow-fall var(--speed) linear infinite, snow-twinkle 3s ease-in-out infinite alternate;
+}
+
+.falling-snow::after {
+  mask-size: 240px;
+  animation-delay: -10s, -1.5s;
+}
+
+@keyframes snow-fall { to { mask-position: 0 1200px; } }
+@keyframes snow-twinkle { to { opacity: 0.5; } }
   
 </style>
 
+</head>
 <body>
 
+<div class="falling-snow"></div>
 <div class="container">
 
 <div class="header">
@@ -228,8 +260,8 @@ h3 {
 </div>
 
 <img src="images/xmas/frameA.gif">
-<img align="right" src="images/xmas/snow2.gif">
-<div class="menubox"><h2>update log</h2>
+<img align="right" src="images/xmas/snow2.gif"><br><br>
+<div class="menubox"><font size="2"><h2>update log</h2></font>
 <div style="width:180px;height:50px;line-height:1em;overflow-y: scroll; overflow-x:hidden;;padding:2px;background-color:#FCFADD;color:#714D03;border:4px double #DEBB07;">
 <font size="2">✩ 26/12/06 <a href="https://orangekat.neocities.org/about">about me update</a>
 <br>✩ 26/12/04 <a href="https://orangekat.neocities.org/2026favorites">blog update</a>
